@@ -1,0 +1,11 @@
+id,name,category,lat,lng,source,evidence,confidence
+main-entrance,Main Campus Entrance,Entry,13.150529,77.609808,https://www.sirmvit.edu/wp-content/uploads/2023/08/green-campus-intiatives.pdf,GPS coordinates printed on an official Sir MVIT geotagged campus photo (22 Feb 2023).,Official GPS photo
+management-block,Management Block / Main Campus Area,Academic,13.150415,77.609899,https://www.sirmvit.edu/wp-content/uploads/2023/08/green-campus-intiatives.pdf,GPS coordinates printed on an official Sir MVIT geotagged pedestrian-path photo (22 Feb 2023); nearby management block named in photo overlay.,Official GPS photo
+science-block,Science Block,Academic,13.15081,77.60904,https://mapcarta.com/W720455140,OpenStreetMap-derived mapped building point.,Public map listing
+electrical-block,Electrical Block,Academic,13.15099,77.60853,https://mapcarta.com/W720455078,OpenStreetMap-derived mapped building point.,Public map listing
+biotech-mba-mca,Biotechnology / MBA / MCA Block,Academic,13.1513,77.60936,https://mapcarta.com/W720455173,OpenStreetMap-derived mapped building point.,Public map listing
+library,MVIT Library,Academic,13.15129,77.60894,https://mapcarta.com/W720456462,OpenStreetMap-derived mapped library point; official college site confirms independent library building.,Public map listing
+temple,Sir MVIT Temple,Facility,13.1514,77.61037,https://mapcarta.com/W720456531,OpenStreetMap-derived mapped point.,Public map listing
+mens-hostel-unit-2,Men's Hostel – Unit 2,Hostel,13.14751,77.6087,https://mapcarta.com/W720454018,OpenStreetMap-derived mapped hostel point.,Public map listing
+mens-hostel-unit-3,Men's Hostel – Unit 3,Hostel,13.14747,77.60914,https://mapcarta.com/W720453710,OpenStreetMap-derived mapped hostel point.,Public map listing
+ladies-hostel-unit-1,Ladies' Hostel – Unit 1,Hostel,13.14908,77.60375,https://mapcarta.com/W720460263,OpenStreetMap-derived mapped hostel point.,Public map listing
